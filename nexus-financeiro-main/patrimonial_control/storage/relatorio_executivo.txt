@@ -1,0 +1,91 @@
+===========================================================================
+RELATÓRIO EXECUTIVO ESTRATÉGICO - NEXUS FINANCEIRO
+===========================================================================
+Data de Geração: 04/05/2026 01:24:20
+Mês de Referência: 2026-03
+===========================================================================
+RELATÓRIO EXECUTIVO ESTRATÉGICO - NEXUS FINANCEIRO
+===========================================================================
+Data de Geração: 04/05/2026 01:24:20
+Mês de Referência: 2026-05
+
+1. PERFORMANCE DA CARTEIRA
+   - Retorno no Mês:      -0,34%
+   - Lucro Financeiro:    R$ -1.007,12
+   - Retorno Acumulado:   -0,34%
+
+2. COMPOSIÇÃO DA CARTEIRA
+Classe                    | Peso %     | Saldo Real (R$)
+-------------------------------------------------------
+Inflação                  |  +35,97%   |   R$ 107.466,94
+Pós Fixado                |  +28,31%   |    R$ 84.593,59
+Pré Fixado                |  +17,80%   |    R$ 53.191,43
+Listados                  |   +9,91%   |    R$ 29.619,09
+Renda Variável Brasil     |   +5,11%   |    R$ 15.261,44
+Alternativo               |   +2,37%   |     R$ 7.084,65
+Multimercado              |   +1,19%   |     R$ 3.552,29
+Proventos                 |   +0,09%   |       R$ 257,50
+
+3. PERFORMANCE ESTRATÉGICA (DETALHADA)
+Classe                    | Peso     | Retorno   | Contrib.  | Lucro R$    
+---------------------------------------------------------------------------
+Inflação                  | +35,97%  | -0,84%    | -0,30%    | R$ -902,72  
+Pós Fixado                | +28,31%  | +0,18%    | +0,05%    | R$ 152,27   
+Pré Fixado                | +17,80%  | +0,32%    | +0,06%    | R$ 170,21   
+Listados                  | +9,91%   | +0,01%    | +0,00%    | R$ 2,96     
+Renda Variável Brasil     | +5,11%   | -2,83%    | -0,14%    | R$ -431,90  
+Alternativo               | +2,37%   | +0,38%    | +0,01%    | R$ 26,92    
+Multimercado              | +1,19%   | -0,70%    | -0,01%    | R$ -24,87   
+Proventos                 | +0,09%   | 0,00%     | 0,00%     | R$ 0,00     
+
+4. VALIDAÇÃO E ALERTAS
+   - Soma dos Saldos:     R$ 301.026,93
+   - Diferença Reconc.:   R$ 0,00
+
+5. FIIs LISTADOS — ANÁLISE DE MERCADO
+Ticker   | Segmento             | DY Anual   | P/VP   | Liquidez       | Renda/Mês    | Sinal
+------------------------------------------------------------------------------------------
+JMBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+MCCI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+CPTS11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+RBRR11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+XPML11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+XPCI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+RBRX11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+PCIP11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+KNCR11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+PVBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+LVBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+BTLG11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+BRCO11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+XPLG11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+HSML11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+CDII11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+
+5b. FIIs FECHADOS — DY IMPLÍCITO (estimado via movimentações)
+Nome                                | DY Impl.   | Renda/Mês    | Confiança 
+---------------------------------------------------------------------------
+XP Habitat Renda Imobiliária Feeder | 4.0%       | R$ 23,35     | [MEDIA]
+LCP Renda Imobiliária Feeder FII    | 7.8%       | R$ 25,06     | [MEDIA]
+
+   RESUMO DE RENDA PASSIVA
+   - FIIs Listados:      R$ 0,00/mês
+   - FIIs Fechados:      R$ 48,41/mês
+   - Ações/BDRs:         R$ 0,00/mês
+   - TOTAL:              R$ 48,41/mês
+   [!] CONCENTRAÇÃO: LCP Renda Imobiliária Feeder FII representa 52% da renda total
+
+7. PROJEÇÃO ESTRATÉGICA
+   META 1: Histórico insuficiente para projeção confiável
+
+   META 2: R$ 4,000/mês em Renda Passiva
+   - Renda Atual:        R$ 48,41/mês
+   - Gap:                R$ 3.951,59/mês
+   - DY Médio Carteira:  5.3% ao ano
+   - Capital Adicional:  R$ 893.061,79
+   - Renda FII_fechado    : R$ 48,41/mês
+   [!] CONCENTRAÇÃO: LCP Renda Imobiliária Feeder FII representa 52% da renda total
+
+======================================================================
+Nexus Financeiro - Estratégia & Precisão
+======================================================================

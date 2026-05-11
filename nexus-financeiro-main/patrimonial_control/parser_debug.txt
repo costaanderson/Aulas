@@ -1,0 +1,10 @@
+DEBUG[Parser]: Section Bound: 3843 to 4439
+DEBUG[Parser]: Content Snippet:
+
+COMPOSIÇÃO
+RENTABILIDADE
+Estratégias Saldo Bruto Mês Atual Ano 12 M 24 M
+Pós Fixado (28,31%) R$ 84.593,59 0,18% 1,57% 13,58% 23,41%
+Inflação (35,97%) R$ 107.466,94 -0,84% 0,69% 9,24% 19,10%
+100,00% Pré Fixado (17,80%) R$ 53.191,43 0,32% 1,49% 10,37% 21,38%
+Renda Variável Brasil (5,11%) R$ 15.261,44
