@@ -1,23 +1,23 @@
 Tipo_Registro,Ativo,Alocacao_Porc,Valor,Variacao_Porc,Mes,data_referencia,data_processamento
 Classe_Estrategia,Pós Fixado,28.31,84593.59,0.18,,2026-03,2026-05-04 01:23:55
-,XP Logístico Prime Yield FII - I FII RL,,,,,2026-03,2026-05-04 01:23:55
-,"RENTABILIDADE X BENCHMARKS MENSAL RENTABILIDADE MENSAL 0,18% 0,33% -0,84% 0,08% 0,32% 0,33% -2,83% -4,17% 0,38% 0,33% 0,01% 0,33% -0,70% 0,33% Pós Fix. Infl. Pré Fix. RVB Alter. Fundos L. Multi. X X X X X X X CDI IPCA CDI IBOV CDI CDI CDI Classes Benchmarks",,,,"RENTABILIDADE X BENCHMARKS ANUAL RENTABILIDADE ANUAL 16,12% 12,28% 7,26% 1,57% 2,51% 0,69% 1,11% 1,49% 2,51% 1,44% 2,51% 2,51% Pós Fix. Infl. Pré Fix. RVB Alter. Fundos L. X X X X X X CDI IPCA CDI IBOV CDI CDI Classes Benchmarks",2026-03,2026-05-04 01:23:55
-,Volatilidade(últimos 24M),,,,"Volatilidade(últimos 12M) 1,39%",2026-03,2026-05-04 01:23:55
-,Retorno Mensal Mínimo -,,,,"Retorno Mensal Máximo 2,12%",2026-03,2026-05-04 01:23:55
-,nan,,,,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Proventos,0.09,257.5,0.0,,2026-03,2026-05-04 01:23:55
 ,Meses Abaixo do CDI 14,,,,Meses Acima do CDI 10,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Fundos Listados,9.91,29619.09,0.01,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Alternativo,2.37,7084.65,0.38,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Renda Variável Brasil,5.11,15261.44,-2.83,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Pré Fixado,17.8,53191.43,0.32,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Inflação,35.97,107466.94,-0.84,,2026-03,2026-05-04 01:23:55
+,nan,,,,,2026-03,2026-05-04 01:23:55
+,Retorno Mensal Mínimo -,,,,"Retorno Mensal Máximo 2,12%",2026-03,2026-05-04 01:23:55
+,"RENTABILIDADE X BENCHMARKS MENSAL RENTABILIDADE MENSAL 0,18% 0,33% -0,84% 0,08% 0,32% 0,33% -2,83% -4,17% 0,38% 0,33% 0,01% 0,33% -0,70% 0,33% Pós Fix. Infl. Pré Fix. RVB Alter. Fundos L. Multi. X X X X X X X CDI IPCA CDI IBOV CDI CDI CDI Classes Benchmarks",,,,"RENTABILIDADE X BENCHMARKS ANUAL RENTABILIDADE ANUAL 16,12% 12,28% 7,26% 1,57% 2,51% 0,69% 1,11% 1,49% 2,51% 1,44% 2,51% 2,51% Pós Fix. Infl. Pré Fix. RVB Alter. Fundos L. X X X X X X CDI IPCA CDI IBOV CDI CDI Classes Benchmarks",2026-03,2026-05-04 01:23:55
+,XP Logístico Prime Yield FII - I FII RL,,,,,2026-03,2026-05-04 01:23:55
 Classe_Estrategia,Multimercado,1.19,3552.29,-0.7,,2026-03,2026-05-04 01:23:55
-Classe_Estrategia,Fundos Listados,9.91,29619.09,0.01,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Multimercado,1.19,3552.29,-0.7,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Pós Fixado,28.31,84593.59,0.18,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Inflação,35.97,107466.94,-0.84,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Pré Fixado,17.8,53191.43,0.32,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Renda Variável Brasil,5.11,15261.44,-2.83,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Alternativo,2.37,7084.65,0.38,,2026-05,2026-05-04 01:07:58
-Classe_Estrategia,Proventos,0.09,257.5,0.0,,2026-05,2026-05-04 01:07:58
+,Volatilidade(últimos 24M),,,,"Volatilidade(últimos 12M) 1,39%",2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Pré Fixado,17.8,53191.43,0.32,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Renda Variável Brasil,5.11,15261.44,-2.83,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Alternativo,2.37,7084.65,0.38,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Fundos Listados,9.91,29619.09,0.01,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Proventos,0.09,257.5,0.0,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Inflação,35.97,107466.94,-0.84,,2026-03,2026-05-04 01:23:55
+Classe_Estrategia,Multimercado,1.19,3552.29,-0.7,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Pós Fixado,28.31,84593.59,0.18,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Inflação,35.97,107466.94,-0.84,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Pré Fixado,17.8,53191.43,0.32,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Renda Variável Brasil,5.11,15261.44,-2.83,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Alternativo,2.37,7084.65,0.38,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Fundos Listados,9.91,29619.09,0.01,,2026-05,2026-05-11 01:03:56
+Classe_Estrategia,Proventos,0.09,257.5,0.0,,2026-05,2026-05-11 01:03:56

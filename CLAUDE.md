@@ -3,9 +3,9 @@ Visão Geral do Projeto
 
 Nexus Financeiro — Sistema autônomo de ingestão e análise financeira baseado em agentes. O sistema monitora o Google Drive, extrai dados de notas de corretagem (PDF) e gera relatórios consultivos.
 
-    Objetivo: Automatizar o acompanhamento rumo a R500kdepatrimo^nioerendapassivadeR4k/mês.
+    Objetivo: Automatizar o acompanhamento rumo a R$500k de patrimônio e rendapassiva de R$4k/mês.
 
-    Core Stack: Agno Framework (Agno Teams), Grok LLM (X.AI), Python 3.10+, Pandas.
+    Core Stack: Agno Framework (Agno Teams), OpenAI LLM, Python 3.10+, Pandas.
 
 Estrutura do Repositório
 
@@ -38,9 +38,9 @@ pip install agno pydantic openai pandas pydrive2 pdfplumber yfinance python-dote
 Arquitetura de Agentes (Sequencial)
 
     AgenteIngestao: Autentica no Drive, detecta arquivo novo via dedup (ultimo_processado.json), baixa PDF.
-    AgenteAnalista: Extrai texto do PDF via pdfplumber, envia ao Grok (grok-3-mini) zero-shot, valida com Pydantic. Fallback automático para PositionParser regex se o Grok falhar.
+    AgenteAnalista: Extrai texto do PDF via pdfplumber, envia ao OpenAI zero-shot, valida com Pydantic. Fallback automático para PositionParser regex se o OpenAI falhar.
     AgenteCalculador: Converte RelatorioAnalista para DataFrames, executa enriquecimento (yfinance), avaliação e projeção das duas metas.
-    AgenteConsultor: Gera narrativa consultiva em português via Grok com contexto dos resultados calculados. Fallback para report.py estruturado se o Grok falhar.
+    AgenteConsultor: Gera narrativa consultiva em português via OpenAI com contexto dos resultados calculados. Fallback para report.py estruturado se o Grok falhar.
 
 Decisões de Design (Padrões do Projeto)
 

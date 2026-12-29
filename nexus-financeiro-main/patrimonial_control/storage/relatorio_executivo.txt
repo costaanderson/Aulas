@@ -1,12 +1,12 @@
 ===========================================================================
 RELATÓRIO EXECUTIVO ESTRATÉGICO - NEXUS FINANCEIRO
 ===========================================================================
-Data de Geração: 04/05/2026 01:24:20
+Data de Geração: 11/05/2026 01:04:01
 Mês de Referência: 2026-03
 ===========================================================================
 RELATÓRIO EXECUTIVO ESTRATÉGICO - NEXUS FINANCEIRO
 ===========================================================================
-Data de Geração: 04/05/2026 01:24:20
+Data de Geração: 11/05/2026 01:04:01
 Mês de Referência: 2026-05
 
 1. PERFORMANCE DA CARTEIRA
@@ -45,46 +45,34 @@ Proventos                 | +0,09%   | 0,00%     | 0,00%     | R$ 0,00
 5. FIIs LISTADOS — ANÁLISE DE MERCADO
 Ticker   | Segmento             | DY Anual   | P/VP   | Liquidez       | Renda/Mês    | Sinal
 ------------------------------------------------------------------------------------------
-JMBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-MCCI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-CPTS11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-RBRR11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-XPML11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-XPCI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-RBRX11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-PCIP11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-KNCR11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-PVBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-LVBI11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-BTLG11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-BRCO11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-XPLG11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-HSML11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
-CDII11   | N/D                  | N/D        | N/D    | N/D            | N/D          | OK
+CPTS11   | N/D                  | 13.9%      | N/D    | R$ 1.055.211,00 | R$ 26,67     | OK
+BTLG11   | N/D                  | 9.3%       | 1.00   | R$ 118.378,00  | R$ 8,02      | ATENÇÃO: P/VP elevado (1.00)
+BRCO11   | N/D                  | 9.6%       | N/D    | R$ 68.562,00   | R$ 6,77      | ATENÇÃO: Liquidez baixa (R$68,562)
+HSML11   | N/D                  | 9.2%       | N/D    | R$ 55.756,00   | R$ 2,15      | ATENÇÃO: Liquidez baixa (R$55,756)
+CDII11   | N/D                  | N/D        | N/D    | R$ 69.504,00   | N/D          | ATENÇÃO: Liquidez baixa (R$69,504)
 
 5b. FIIs FECHADOS — DY IMPLÍCITO (estimado via movimentações)
 Nome                                | DY Impl.   | Renda/Mês    | Confiança 
 ---------------------------------------------------------------------------
-XP Habitat Renda Imobiliária Feeder | 4.0%       | R$ 23,35     | [MEDIA]
+XP Habitat Renda Imobiliária Feeder | 3.8%       | R$ 23,35     | [MEDIA]
 LCP Renda Imobiliária Feeder FII    | 7.8%       | R$ 25,06     | [MEDIA]
 
    RESUMO DE RENDA PASSIVA
-   - FIIs Listados:      R$ 0,00/mês
+   - FIIs Listados:      R$ 43,62/mês
    - FIIs Fechados:      R$ 48,41/mês
    - Ações/BDRs:         R$ 0,00/mês
-   - TOTAL:              R$ 48,41/mês
-   [!] CONCENTRAÇÃO: LCP Renda Imobiliária Feeder FII representa 52% da renda total
+   - TOTAL:              R$ 92,03/mês
 
 7. PROJEÇÃO ESTRATÉGICA
    META 1: Histórico insuficiente para projeção confiável
 
    META 2: R$ 4,000/mês em Renda Passiva
-   - Renda Atual:        R$ 48,41/mês
-   - Gap:                R$ 3.951,59/mês
-   - DY Médio Carteira:  5.3% ao ano
-   - Capital Adicional:  R$ 893.061,79
+   - Renda Atual:        R$ 92,03/mês
+   - Gap:                R$ 3.907,97/mês
+   - DY Médio Carteira:  7.1% ao ano
+   - Capital Adicional:  R$ 663.511,73
+   - Renda FII_listado    : R$ 43,62/mês
    - Renda FII_fechado    : R$ 48,41/mês
-   [!] CONCENTRAÇÃO: LCP Renda Imobiliária Feeder FII representa 52% da renda total
 
 ======================================================================
 Nexus Financeiro - Estratégia & Precisão

@@ -39,11 +39,15 @@ class DriveReader:
             
             gauth = GoogleAuth()
             gauth.DEFAULT_SETTINGS['client_config_file'] = self.client_secrets_file
-            
+            # Forçar access_type=offline para garantir refresh_token
+            gauth.DEFAULT_SETTINGS['oauth_scope'] = ['https://www.googleapis.com/auth/drive']
+            gauth.DEFAULT_SETTINGS['access_type'] = 'offline'
+            gauth.DEFAULT_SETTINGS['approval_prompt'] = 'force'
+
             # Carregar credenciais salvas
             if os.path.exists(self.credentials_file):
                 gauth.LoadCredentialsFile(self.credentials_file)
-            
+
             # Autenticar
             if gauth.credentials is None:
                 # Primeira autenticação
@@ -59,7 +63,7 @@ class DriveReader:
                 except Exception as refresh_error:
                     self.logger.warning(f"Falha ao renovar token: {refresh_error}")
                     self.logger.info("Realizando nova autenticação...")
-                    # Se falhar, remover credenciais antigas e autenticar novamente
+                    # Remover credenciais antigas e autenticar novamente com offline
                     if os.path.exists(self.credentials_file):
                         os.remove(self.credentials_file)
                     gauth.LocalWebserverAuth()
